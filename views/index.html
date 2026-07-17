@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cloud Native URL Analytics Platform</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Cloud Native URL Analytics Platform</h1>
+
+        <form action="/" method="POST">
+
+            <div>
+                <label for="url">Enter URL</label>
+                <input
+                    type="url"
+                    id="url"
+                    name="url"
+                    placeholder="https://example.com"
+                    required
+                >
+            </div>
+
+            <div>
+                <label for="shortCode">Custom Short Code (Optional)</label>
+                <input
+                    type="text"
+                    id="shortCode"
+                    name="shortCode"
+                    placeholder="Leave blank for auto-generated code"
+                >
+            </div>
+
+            <button type="submit">
+                Generate Short URL
+            </button>
+
+        </form>
+
+        <hr>
+
+        <h2>Generated URLs</h2>
+
+        <ul>
+            {{shortened_urls}}
+        </ul>
+
+    </div>
+
+</body>
+</html>
